@@ -140,10 +140,6 @@ const HomeContent = () => (
 
 const ProjectCard = ({ project }: { project: typeof PROJECTS[0] & { productUrl?: string } }) => {
   const [isOpen, setIsOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState<'report' | 'product'>('report');
-
-  const currentPdf = activeTab === 'report' ? project.pdfUrl : project.productUrl;
-  const encodedPdfPath = currentPdf ? encodeURI(`/${currentPdf}`) : "";
 
   return (
     <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden transition-all duration-200">
@@ -184,66 +180,82 @@ const ProjectCard = ({ project }: { project: typeof PROJECTS[0] & { productUrl?:
             </h4>
 
             {project.pdfUrl ? (
-              <div className="border border-gray-200 rounded-xl overflow-hidden bg-gray-50 shadow-sm">
-                {/* Tabs selection if product exists */}
+              <div className="space-y-6">
+                {/* Báo cáo lý thuyết */}
+                <div className="border border-gray-200 rounded-xl overflow-hidden bg-gray-50 shadow-sm">
+                  {/* PDF Toolbar */}
+                  <div className="bg-gray-100 border-b border-gray-200 px-4 py-2.5 flex items-center justify-between flex-wrap gap-2">
+                    <div className="flex items-center gap-2 min-w-0">
+                      <FileText className="text-red-500 flex-shrink-0" size={18} />
+                      <span className="text-sm font-semibold text-gray-700 truncate">Báo cáo: {project.pdfUrl}</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <a
+                        href={encodeURI(`/${project.pdfUrl}`)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs bg-white text-gray-700 border border-gray-300 px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-gray-50 transition-colors shadow-xs"
+                      >
+                        <ExternalLink size={14} /> Mở tab mới
+                      </a>
+                      <a
+                        href={encodeURI(`/${project.pdfUrl}`)}
+                        download={project.pdfUrl}
+                        className="text-xs bg-blue-600 text-white px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-blue-700 transition-colors shadow-xs font-medium"
+                      >
+                        Tải xuống
+                      </a>
+                    </div>
+                  </div>
+
+                  {/* PDF Iframe Viewer */}
+                  <div className="w-full h-[550px] bg-white relative">
+                    <iframe
+                      src={encodeURI(`/${project.pdfUrl}`)}
+                      className="w-full h-full border-none"
+                      title={`PDF Báo cáo ${project.title}`}
+                    />
+                  </div>
+                </div>
+
+                {/* Sản phẩm thực tế (nếu có) */}
                 {project.productUrl && (
-                  <div className="flex border-b border-gray-200 bg-gray-100">
-                    <button
-                      onClick={() => setActiveTab('report')}
-                      className={`flex-1 py-2.5 text-xs font-semibold border-r border-gray-200 transition-all ${
-                        activeTab === 'report'
-                          ? 'bg-white text-blue-600 border-b-2 border-b-blue-600'
-                          : 'text-gray-500 hover:text-gray-700 hover:bg-gray-50'
-                      }`}
-                    >
-                      Báo cáo lý thuyết
-                    </button>
-                    <button
-                      onClick={() => setActiveTab('product')}
-                      className={`flex-1 py-2.5 text-xs font-semibold transition-all ${
-                        activeTab === 'product'
-                          ? 'bg-white text-blue-600 border-b-2 border-b-blue-600'
-                          : 'text-gray-500 hover:text-gray-700 hover:bg-gray-50'
-                      }`}
-                    >
-                      Sản phẩm thực tế (AI & Gen Z)
-                    </button>
+                  <div className="border border-gray-200 rounded-xl overflow-hidden bg-gray-50 shadow-sm">
+                    {/* PDF Toolbar */}
+                    <div className="bg-gray-100 border-b border-gray-200 px-4 py-2.5 flex items-center justify-between flex-wrap gap-2">
+                      <div className="flex items-center gap-2 min-w-0">
+                        <FileText className="text-blue-500 flex-shrink-0" size={18} />
+                        <span className="text-sm font-semibold text-gray-700 truncate">Sản phẩm: {project.productUrl}</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <a
+                          href={encodeURI(`/${project.productUrl}`)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs bg-white text-gray-700 border border-gray-300 px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-gray-50 transition-colors shadow-xs"
+                        >
+                          <ExternalLink size={14} /> Mở tab mới
+                        </a>
+                        <a
+                          href={encodeURI(`/${project.productUrl}`)}
+                          download={project.productUrl}
+                          className="text-xs bg-blue-600 text-white px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-blue-700 transition-colors shadow-xs font-medium"
+                        >
+                          Tải xuống
+                        </a>
+                      </div>
+                    </div>
+
+                    {/* PDF Iframe Viewer */}
+                    <div className="w-full h-[550px] bg-white relative">
+                      <iframe
+                        src={encodeURI(`/${project.productUrl}`)}
+                        className="w-full h-full border-none"
+                        title={`PDF Sản phẩm ${project.title}`}
+                      />
+                    </div>
                   </div>
                 )}
-
-                {/* PDF Toolbar */}
-                <div className="bg-gray-100 border-b border-gray-200 px-4 py-2.5 flex items-center justify-between flex-wrap gap-2">
-                  <div className="flex items-center gap-2 min-w-0">
-                    <FileText className="text-red-500 flex-shrink-0" size={18} />
-                    <span className="text-sm font-medium text-gray-700 truncate">{currentPdf}</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <a
-                      href={encodedPdfPath}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-xs bg-white text-gray-700 border border-gray-300 px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-gray-50 transition-colors shadow-xs"
-                    >
-                      <ExternalLink size={14} /> Mở tab mới
-                    </a>
-                    <a
-                      href={encodedPdfPath}
-                      download={currentPdf}
-                      className="text-xs bg-blue-600 text-white px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-blue-700 transition-colors shadow-xs font-medium"
-                    >
-                      Tải xuống
-                    </a>
-                  </div>
-                </div>
-
-                {/* PDF Iframe Viewer */}
-                <div className="w-full h-[550px] bg-white relative">
-                  <iframe
-                    src={encodedPdfPath}
-                    className="w-full h-full border-none"
-                    title={`PDF ${project.title}`}
-                  />
-                </div>
               </div>
             ) : (
               <div className="bg-gray-50 rounded-xl p-8 text-center border border-dashed border-gray-300">
