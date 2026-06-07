@@ -17,55 +17,54 @@ const PROJECTS = [
   {
     id: 1,
     title: "Bài 1: Máy tính và các thiết bị ngoại vi",
-    goal: "Nắm vững thao tác cơ bản với tệp tin, thư mục và quản lý dữ liệu cá nhân.",
+    goal: "Xây dựng tư duy quản lý dữ liệu khoa học, áp dụng quy tắc đặt tên chuẩn mực để tối ưu hóa việc lưu trữ, tìm kiếm mã nguồn và tài liệu cho các dự án phần mềm.",
     process: [
-      "Tổ chức lại cấu trúc thư mục học tập.",
-      "Sử dụng phím tắt và các tính năng quản lý tệp tin nâng cao.",
-      "Sao lưu dữ liệu lên nền tảng đám mây (Google Drive)."
+      "Thiết lập cấu trúc: Thay vì để tệp tin lộn xộn ở màn hình Desktop, mình đã xây dựng một cây thư mục phân cấp theo logic dự án phần mềm (Root > Src > Docs > Assets).",
+      "Chuẩn hóa định dạng: Áp dụng quy tắc đặt tên không dấu, không khoảng trắng, sử dụng chuẩn snake_case (ví dụ: bao_cao_adjuge.pdf) hoặc camelCase cho toàn bộ thư mục và tệp tin. Điều này giúp tránh tuyệt đối các lỗi gãy đường dẫn (broken path) khi tải code lên các server hoặc GitHub sau này."
     ],
     pdfUrl: "Bai 1 Bao cao.pdf"
   },
   {
     id: 2,
     title: "Bài 2: Khai thác dữ liệu và thông tin",
-    goal: "Tìm kiếm, đánh giá và trích xuất thông tin học thuật đáng tin cậy.",
+    goal: "Nâng cao năng lực Information Literacy (Trí tuệ Thông tin), biết cách tra cứu, sàng lọc và đánh giá độ tin cậy của các nguồn tài liệu học thuật chuyên sâu chuẩn bị cho việc nghiên cứu AI.",
     process: [
-      "Sử dụng Google Scholar và các toán tử tìm kiếm nâng cao.",
-      "Đánh giá độ tin cậy của nguồn tài liệu (CRAAP test).",
-      "Tổng hợp thông tin vào tài liệu nghiên cứu."
+      "Thu thập dữ liệu: Sử dụng các toán tử tìm kiếm nâng cao (Boolean operators) trên các cơ sở dữ liệu học thuật như Google Scholar và IEEE Xplore để thu thập 10 tài liệu về chủ đề \"AI trong giáo dục\".",
+      "Đánh giá độ tin cậy: Lập bảng matrix phân tích chéo các nguồn tin dựa trên các tiêu chí cốt lõi: Chỉ số uy tín của tạp chí (Q-ranking), mức độ ảnh hưởng của tác giả và lượt trích dẫn.",
+      "Ứng dụng AI chuyên sâu: Trải nghiệm sử dụng công cụ AI học thuật chuyên biệt (Consensus/Elicit) để trích xuất tự động dữ liệu nghiên cứu từ các file PDF, giúp tăng tốc độ tổng quan tài liệu (Literature Review)."
     ],
     pdfUrl: "Bài 2 Báo cáo.pdf"
   },
   {
     id: 3,
     title: "Bài 3: Tổng quan về trí tuệ nhân tạo",
-    goal: "Viết Prompt hiệu quả để tối ưu hóa việc sử dụng AI trong học tập.",
+    goal: "Làm chủ kỹ năng Kỹ nghệ Câu lệnh (Prompt Engineering) để giao tiếp chính xác với các Mô hình Ngôn ngữ Lớn (LLMs), biến AI từ một cỗ máy trả lời chung chung thành một \"trợ lý nghiên cứu\" đắc lực.",
     process: [
-      "Tìm hiểu các nguyên tắc cơ bản của Prompt Engineering.",
-      "Thử nghiệm các cấu trúc Prompt khác nhau trên ChatGPT/Gemini.",
-      "So sánh kết quả và tinh chỉnh Prompt để có câu trả lời tốt nhất."
+      "Thực nghiệm đối chứng: Tiến hành so sánh kết quả đầu ra của ChatGPT/Gemini thông qua 3 cấp độ câu lệnh: Cơ bản - Cải tiến - Nâng cao.",
+      "Áp dụng kỹ thuật phức tạp: Sử dụng phối hợp các kỹ thuật Prompting tiên tiến như: Đóng vai (Role-prompting), Suy luận tuần tự (Chain-of-thought), và Cung cấp ví dụ mẫu (Few-shot). Việc này giúp ép AI phải tuân thủ nghiêm ngặt định dạng đầu ra và triệt tiêu hiện tượng \"ảo giác\" (hallucination).",
+      "Đúc kết: Xây dựng thành công mô hình C.R.E.A.T.E (Context, Role, Examples, Action, Tone, Exclusions) làm kim chỉ nam cho mọi tương tác với AI sau này."
     ],
     pdfUrl: "Bài 3 Báo cáo.pdf"
   },
   {
     id: 4,
     title: "Bài 4: Giao tiếp & hợp tác trong môi trường số",
-    goal: "Sử dụng thành thạo các công cụ làm việc nhóm trực tuyến.",
+    goal: "Vận dụng hệ sinh thái công cụ số để quản lý tiến độ Agile, kiểm soát mã nguồn và giao tiếp liền mạch trong quá trình phát triển dự án phần mềm \"Adjuge\".",
     process: [
-      "Thiết lập bảng Trello/Notion để quản lý dự án nhóm.",
-      "Phân chia công việc và theo dõi tiến độ.",
-      "Sử dụng Google Docs/Slides để cùng chỉnh sửa tài liệu."
+      "Quản lý tiến độ: Thiết lập bảng Kanban trên Trello, chia nhỏ các tính năng thành các thẻ công việc (Task cards) và gán trách nhiệm rõ ràng để minh bạch hóa workflow.",
+      "Cộng tác mã nguồn: Khởi tạo Repository trên GitHub. Thay vì code trực tiếp lên nhánh main, mình thực hành việc tạo nhánh phụ (branching), commit mã nguồn và tạo Pull Request để giải quyết các xung đột (Merge Conflict) cùng đồng đội.",
+      "Đồng bộ thông tin: Sử dụng Google Docs để viết Đặc tả yêu cầu hệ thống (SRS) theo thời gian thực và dùng Messenger làm kênh Daily Stand-up (cập nhật tiến độ hằng ngày)."
     ],
     pdfUrl: "Bài 4 Báo cáo.pdf"
   },
   {
     id: 5,
     title: "Bài 5: Sáng tạo nội dung số",
-    goal: "Ứng dụng AI để hỗ trợ quá trình lên ý tưởng và tạo nội dung.",
+    goal: "Vận dụng đa công cụ sáng tạo để thiết kế các ấn phẩm truyền thông đa phương tiện, giúp trực quan hóa và \"tiếp thị\" các tính năng kỹ thuật khô khan của phần mềm đến người dùng cuối.",
     process: [
-      "Sử dụng AI để phác thảo dàn ý cho bài thuyết trình.",
-      "Tạo hình ảnh minh họa bằng công cụ AI (Midjourney/DALL-E).",
-      "Biên tập và hoàn thiện nội dung cuối cùng."
+      "Lập kế hoạch nội dung: Sử dụng tính năng Database của Notion để xây dựng Content Calendar (Lịch trình đăng bài), viết kịch bản chi tiết trước khi thiết kế.",
+      "Thiết kế hình ảnh: Dùng Canva để chuyển đổi các luồng dữ liệu (Data flow) phức tạp thành một Infographic 4 bước thân thiện, và thiết kế một Poster sự kiện ra mắt có độ tương phản cao, tích hợp mã QR.",
+      "Sản xuất Video: Quay màn hình thao tác tính năng (Screencast) bằng OBS, sau đó đưa vào CapCut PC để tăng tốc độ, chèn phụ đề tự động (Auto-captions) và âm thanh tạo ra một video TikTok/Reels hướng dẫn dài 60 giây."
     ],
     pdfUrl: "Báo cáo tuần 5.pdf",
     productUrl: "AI và Gen Z.pdf"
@@ -73,11 +72,11 @@ const PROJECTS = [
   {
     id: 6,
     title: "Bài 6: An toàn và liêm chính học thuật",
-    goal: "Hiểu và áp dụng các nguyên tắc đạo đức khi sử dụng AI.",
+    goal: "Hình thành \"hệ miễn dịch số\" trước các rủi ro an ninh mạng và thiết lập bộ khung đạo đức cá nhân (AI Ethics) khi làm việc với công nghệ mới.",
     process: [
-      "Tìm hiểu về đạo văn và cách trích dẫn nguồn khi dùng AI.",
-      "Kiểm tra bài viết bằng Turnitin/công cụ check đạo văn.",
-      "Xây dựng quy tắc sử dụng AI cá nhân."
+      "Bảo mật cá nhân & Chống lừa đảo: Thực hiện rà soát rò rỉ dữ liệu (HaveIBeenPwned), thiết lập hệ thống quản lý mật khẩu tập trung (Bitwarden), và bật xác thực 2 lớp (2FA) cho các tài khoản trọng yếu (GitHub, Google). Xây dựng checklist 10 điểm nhận diện lừa đảo Kỹ nghệ xã hội (Social Engineering).",
+      "Liêm chính học thuật: Phân tích sự khác biệt giữa Paraphrasing chuẩn mực và lỗi \"đạo văn chắp vá\" (Patchwriting) thông qua công cụ Turnitin.",
+      "Thiết lập nguyên tắc: Xây dựng và thiết kế Infographic bộ 6 nguyên tắc H.O.N.E.S.T. Bộ nguyên tắc này vạch rõ ranh giới: chỉ sử dụng AI làm trợ lý tư duy (Co-pilot), tuyệt đối không dùng AI làm tác giả viết hộ (Auto-pilot) và luôn minh bạch trong việc trích dẫn APA/Harvard."
     ],
     pdfUrl: "Bài 6 Báo cáo.pdf"
   }
@@ -95,7 +94,7 @@ const HomeContent = () => (
         <h1 className="text-3xl font-bold text-gray-900 mb-2">Ninh Đức Hải</h1>
         <p className="text-lg text-blue-600 font-medium mb-4">Sinh viên ngành KHMT trường ĐH Công Nghệ - ĐHQG Hà Nội</p>
         <p className="text-gray-600 leading-relaxed">
-          Sở thích của mình là tìm tòi các thuật toán thú vị, tập tành viết code phát triển phần mềm và dùng công nghệ để giải quyết những vấn đề thực tế trong cuộc sống. 
+          Sở thích của mình là tìm tòi các thuật toán thú vị, tập tành viết code phát triển phần mềm và dùng công nghệ để giải quyết những vấn đề thực tế trong cuộc sống.
           Mình luôn muốn tìm ra cách <strong>tự động hóa quy trình phân tích dữ liệu, tối ưu hóa từng dòng code</strong> sao cho chạy nhanh nhất và tận dụng AI làm trợ thủ đắc lực hỗ trợ tạo ra những sản phẩm thực sự có ích.
         </p>
       </div>
@@ -108,7 +107,7 @@ const HomeContent = () => (
           <h2 className="text-xl font-bold text-gray-800">Mục tiêu & Định hướng</h2>
         </div>
         <p className="text-gray-600 leading-relaxed">
-          Mong muốn làm chủ các công nghệ mới để <strong>tối ưu hóa quy trình lập trình (debug runtime, refactor thuật toán và viết script tự động hóa)</strong>. 
+          Mong muốn làm chủ các công nghệ mới để <strong>tối ưu hóa quy trình lập trình (debug runtime, refactor thuật toán và viết script tự động hóa)</strong>.
           Bên cạnh đó, hướng tới việc xây dựng các hệ thống phần mềm có tính mở rộng cao và áp dụng quy tắc <strong>Liêm chính học thuật</strong> trong việc sử dụng AI.
         </p>
       </div>
@@ -319,15 +318,15 @@ const ReflectionContent = () => (
         </section>
 
         <section>
-          <h3 className="text-lg font-bold text-gray-800 mb-2">3. Điểm đắc ý & Thách thức</h3>
+          <h3 className="text-lg font-bold text-gray-800 mb-2">3. Kết quả & Quá trình rèn luyện</h3>
           <ul className="space-y-3 text-gray-600 text-justify">
             <li className="flex items-start gap-2">
               <Award className="text-green-500 flex-shrink-0 mt-1" size={18} />
-              <span><strong>Điểm đắc ý:</strong> Xây dựng được quy tắc cá nhân để bảo vệ sự <strong>Liêm chính học thuật</strong>, tuyệt đối không copy-paste mù quáng mà luôn tự mình kiểm tra tính đúng đắn và tối ưu lại thuật toán do AI đề xuất.</span>
+              <span><strong>Kết quả:</strong> Xây dựng được quy tắc cá nhân để bảo vệ sự <strong>Liêm chính học thuật</strong>, tuyệt đối không copy-paste mù quáng mà luôn tự mình kiểm tra tính đúng đắn và tối ưu lại thuật toán do AI đề xuất.</span>
             </li>
             <li className="flex items-start gap-2">
               <Target className="text-red-400 flex-shrink-0 mt-1" size={18} />
-              <span><strong>Thách thức:</strong> Hồi mới mày mò học Prompt Engineering để tạo script tự động hóa, mình cứ viết câu lệnh cơ bản sơ sài khiến AI liên tục trả về code rác và lỗi logic do hiện tượng <strong>Hallucination</strong>. Mình đã tự vượt qua bằng cách chuyển sang cấu trúc <strong>Prompt Nâng cao</strong> (đóng vai kỹ sư phần mềm, phân rã tác vụ lớn thành các bước tuần tự rõ ràng kèm dữ liệu mẫu) để kiểm soát chất lượng sinh code.</span>
+              <span><strong>Quá trình rèn luyện:</strong> Hồi mới mày mò học Prompt Engineering để tạo script tự động hóa, mình đã viết câu lệnh cơ bản sơ sài khiến AI liên tục trả về code rác và lỗi logic do hiện tượng <strong>Hallucination</strong>. Mình đã tự vượt qua bằng cách chuyển sang cấu trúc <strong>Prompt Nâng cao</strong> (đóng vai kỹ sư phần mềm, phân rã tác vụ lớn thành các bước tuần tự rõ ràng kèm dữ liệu mẫu) để kiểm soát chất lượng sinh code.</span>
             </li>
           </ul>
         </section>
