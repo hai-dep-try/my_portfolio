@@ -95,8 +95,8 @@ const HomeContent = () => (
         <h1 className="text-3xl font-bold text-gray-900 mb-2">Ninh Đức Hải</h1>
         <p className="text-lg text-blue-600 font-medium mb-4">Sinh viên ngành KHMT trường ĐH Công Nghệ - ĐHQG Hà Nội</p>
         <p className="text-gray-600 leading-relaxed">
-          Sở thích của tôi là đọc sách, tự học hỏi các kiến thức mới và ứng dụng công nghệ vào đời sống thực tế.
-          Tôi luôn tìm kiếm cách tối ưu hóa hiệu suất làm việc và học tập thông qua các công cụ kỹ thuật số.
+          Sở thích của tôi là nghiên cứu thuật toán, phát triển phần mềm và ứng dụng công nghệ để giải quyết các bài toán thực tế.
+          Tôi luôn tìm kiếm cách **tự động hóa quy trình phân tích dữ liệu, tối ưu hóa các dòng code và tận dụng AI** để hỗ trợ quá trình phát triển sản phẩm hiệu quả hơn.
         </p>
       </div>
     </div>
@@ -108,9 +108,8 @@ const HomeContent = () => (
           <h2 className="text-xl font-bold text-gray-800">Mục tiêu & Định hướng</h2>
         </div>
         <p className="text-gray-600 leading-relaxed">
-          Mong muốn làm chủ các công cụ AI và công nghệ số để tự động hóa các tác vụ lặp đi lặp lại,
-          tăng cường khả năng nghiên cứu và xử lý dữ liệu chuyên ngành. Hướng tới việc trở thành một nhân sự
-          toàn diện, thích ứng nhanh với kỷ nguyên số.
+          Mong muốn làm chủ các công nghệ mới để **tối ưu hóa quy trình lập trình (debug runtime, refactor thuật toán và viết script tự động hóa)**. 
+          Bên cạnh đó, hướng tới việc xây dựng các hệ thống phần mềm có tính mở rộng cao và áp dụng quy tắc **Liêm chính học thuật** trong việc sử dụng AI.
         </p>
       </div>
 
@@ -307,13 +306,13 @@ const ReflectionContent = () => (
             <div className="bg-gray-50 p-4 rounded-lg border border-gray-100">
               <h4 className="font-semibold text-blue-700 mb-2">Kỹ năng viết Prompt</h4>
               <p className="text-sm text-gray-600">
-                Hiểu được cách "giao tiếp" với AI. Việc đặt ngữ cảnh, vai trò và giới hạn rõ ràng giúp tôi nhận được những câu trả lời có độ chính xác cao và ứng dụng trực tiếp được vào chuyên môn.
+                Làm chủ kỹ thuật thiết kế **Prompt Nâng cao** (như Chain-of-Thought hay Few-shot). Hiểu rõ cách phân tích và kiểm soát chất lượng dữ liệu đầu ra từ AI để giảm thiểu tối đa hiện tượng **Hallucination (Ảo giác AI)** khi tạo mã nguồn hay phân tích học thuật.
               </p>
             </div>
             <div className="bg-gray-50 p-4 rounded-lg border border-gray-100">
               <h4 className="font-semibold text-blue-700 mb-2">Hợp tác trực tuyến</h4>
               <p className="text-sm text-gray-600">
-                Sử dụng các không gian làm việc số giúp việc quản lý tiến độ nhóm trở nên minh bạch và trôi chảy hơn, xóa bỏ rào cản về không gian và thời gian.
+                Thực hành **Quản lý tiến độ Agile** trên Trello và quản lý mã nguồn qua **GitHub** thông qua dự án **Adjuge**. Học được cách tổ chức các nhánh phát triển độc lập và trực tiếp **giải quyết xung đột mã nguồn (merge conflict)** khi tích hợp code của nhóm.
               </p>
             </div>
           </div>
@@ -324,11 +323,11 @@ const ReflectionContent = () => (
           <ul className="space-y-3 text-gray-600 text-justify">
             <li className="flex items-start gap-2">
               <Award className="text-green-500 flex-shrink-0 mt-1" size={18} />
-              <span><strong>Điểm đắc ý:</strong> Xây dựng được bộ nguyên tắc sử dụng AI cá nhân (minh bạch, không đạo văn, luôn có sự phản biện lại kết quả của máy), giữ vững liêm chính học thuật.</span>
+              <span><strong>Điểm đắc ý:</strong> Xây dựng được quy tắc cá nhân để bảo vệ sự **Liêm chính học thuật**, tuyệt đối không copy-paste mù quáng mà luôn kiểm tra tính đúng đắn và tối ưu lại thuật toán do AI đề xuất.</span>
             </li>
             <li className="flex items-start gap-2">
               <Target className="text-red-400 flex-shrink-0 mt-1" size={18} />
-              <span><strong>Thách thức:</strong> Ban đầu bị "ngợp" do phải làm quen với quá nhiều công cụ mới cùng lúc. Tôi đã vượt qua bằng cách chia nhỏ thời gian tìm hiểu từng công cụ và áp dụng ngay vào bài tập thực tế.</span>
+              <span><strong>Thách thức:</strong> Khi mới làm quen với Prompt Engineering để tạo script tự động hóa, tôi viết câu lệnh cơ bản khiến AI trả về code rác và lỗi logic nghiêm trọng do **Hallucination**. Tôi đã giải quyết bằng cách áp dụng cấu trúc **Prompt Nâng cao** (đóng vai kỹ sư phần mềm, phân rã tác vụ lớn thành các bước tuần tự rõ ràng kèm dữ liệu mẫu) để kiểm soát chất lượng sinh code.</span>
             </li>
           </ul>
         </section>
