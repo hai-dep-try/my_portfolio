@@ -88,8 +88,8 @@ const PROJECTS = [
 const HomeContent = () => (
   <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
     <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col md:flex-row gap-8 items-center">
-      <div className="w-32 h-32 rounded-full bg-blue-100 flex items-center justify-center flex-shrink-0 border-4 border-white shadow-lg">
-        <User size={48} className="text-blue-600" />
+      <div className="w-32 h-32 rounded-full overflow-hidden flex-shrink-0 border-4 border-white shadow-lg">
+        <img src="/TVH00585.JPG" alt="Ninh Đức Hải" className="w-full h-full object-cover" />
       </div>
       <div>
         <h1 className="text-3xl font-bold text-gray-900 mb-2">Ninh Đức Hải</h1>
