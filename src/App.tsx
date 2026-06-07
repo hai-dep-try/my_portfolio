@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import {
   User,
   Briefcase,
@@ -145,14 +145,14 @@ const ProjectCard = ({ project }: { project: typeof PROJECTS[0] }) => {
 
   return (
     <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden transition-all duration-200">
-      <button 
+      <button
         onClick={() => setIsOpen(!isOpen)}
         className="w-full px-6 py-4 flex items-center justify-between bg-white hover:bg-gray-50 transition-colors"
       >
         <h3 className="text-lg font-semibold text-gray-800 text-left">{project.title}</h3>
         {isOpen ? <ChevronUp className="text-gray-400" /> : <ChevronDown className="text-gray-400" />}
       </button>
-      
+
       {isOpen && (
         <div className="px-6 pb-6 pt-2 border-t border-gray-100 animate-in slide-in-from-top-2 duration-300">
           <div className="bg-blue-50/50 p-4 rounded-lg mb-6 border border-blue-100">
@@ -180,7 +180,7 @@ const ProjectCard = ({ project }: { project: typeof PROJECTS[0] }) => {
             <h4 className="font-semibold text-gray-800 mb-3 flex items-center gap-2">
               <FileText size={18} /> Sản phẩm & Minh chứng
             </h4>
-            
+
             {project.pdfUrl ? (
               <div className="border border-gray-200 rounded-xl overflow-hidden bg-gray-50 shadow-sm">
                 {/* PDF Toolbar */}
@@ -190,16 +190,16 @@ const ProjectCard = ({ project }: { project: typeof PROJECTS[0] }) => {
                     <span className="text-sm font-medium text-gray-700 truncate">{project.pdfUrl}</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <a 
-                      href={encodedPdfPath} 
-                      target="_blank" 
-                      rel="noopener noreferrer" 
+                    <a
+                      href={encodedPdfPath}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-xs bg-white text-gray-700 border border-gray-300 px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-gray-50 transition-colors shadow-xs"
                     >
                       <ExternalLink size={14} /> Mở tab mới
                     </a>
-                    <a 
-                      href={encodedPdfPath} 
+                    <a
+                      href={encodedPdfPath}
                       download={project.pdfUrl}
                       className="text-xs bg-blue-600 text-white px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-blue-700 transition-colors shadow-xs font-medium"
                     >
@@ -207,11 +207,11 @@ const ProjectCard = ({ project }: { project: typeof PROJECTS[0] }) => {
                     </a>
                   </div>
                 </div>
-                
+
                 {/* PDF Iframe Viewer */}
                 <div className="w-full h-[550px] bg-white relative">
-                  <iframe 
-                    src={encodedPdfPath} 
+                  <iframe
+                    src={encodedPdfPath}
                     className="w-full h-full border-none"
                     title={`PDF ${project.title}`}
                   />
