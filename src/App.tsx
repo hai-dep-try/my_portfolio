@@ -95,8 +95,8 @@ const HomeContent = () => (
         <h1 className="text-3xl font-bold text-gray-900 mb-2">Ninh Đức Hải</h1>
         <p className="text-lg text-blue-600 font-medium mb-4">Sinh viên ngành KHMT trường ĐH Công Nghệ - ĐHQG Hà Nội</p>
         <p className="text-gray-600 leading-relaxed">
-          Sở thích của tôi là nghiên cứu thuật toán, phát triển phần mềm và ứng dụng công nghệ để giải quyết các bài toán thực tế.
-          Tôi luôn tìm kiếm cách <strong>tự động hóa quy trình phân tích dữ liệu, tối ưu hóa các dòng code và tận dụng AI</strong> để hỗ trợ quá trình phát triển sản phẩm hiệu quả hơn.
+          Sở thích của mình là tìm tòi các thuật toán thú vị, tập tành viết code phát triển phần mềm và dùng công nghệ để giải quyết những vấn đề thực tế trong cuộc sống. 
+          Mình luôn muốn tìm ra cách <strong>tự động hóa quy trình phân tích dữ liệu, tối ưu hóa từng dòng code</strong> sao cho chạy nhanh nhất và tận dụng AI làm trợ thủ đắc lực hỗ trợ tạo ra những sản phẩm thực sự có ích.
         </p>
       </div>
     </div>
@@ -296,7 +296,7 @@ const ReflectionContent = () => (
         <section>
           <h3 className="text-lg font-bold text-gray-800 mb-2">1. Trải nghiệm và cảm nhận</h3>
           <p className="text-gray-600 leading-relaxed text-justify">
-            Từ những ngày đầu còn bỡ ngỡ với các công cụ như ChatGPT, Notion hay Trello, đến nay tôi đã có thể tự tay cấu trúc và hoàn thiện Portfolio này. Quá trình này đã thay đổi hoàn toàn tư duy của tôi: công nghệ không chỉ là công cụ giải trí, mà là đòn bẩy tư duy giúp tăng tốc quá trình học tập và làm việc nếu biết sử dụng đúng cách.
+            Từ những ngày đầu còn bỡ ngỡ với các công cụ như ChatGPT, Notion hay Trello, đến nay mình đã có thể tự tay cấu trúc và hoàn thiện Portfolio này. Quá trình này thực sự thay đổi hoàn toàn tư duy của mình: công nghệ không chỉ là những thứ để giải trí, mà là đòn bẩy tư duy tuyệt vời giúp tăng tốc quá trình học tập và làm việc nếu mình biết khai thác đúng cách.
           </p>
         </section>
 
@@ -306,13 +306,13 @@ const ReflectionContent = () => (
             <div className="bg-gray-50 p-4 rounded-lg border border-gray-100">
               <h4 className="font-semibold text-blue-700 mb-2">Kỹ năng viết Prompt</h4>
               <p className="text-sm text-gray-600">
-                Làm chủ kỹ thuật thiết kế <strong>Prompt Nâng cao</strong> (như Chain-of-Thought hay Few-shot). Hiểu rõ cách phân tích và kiểm soát chất lượng dữ liệu đầu ra từ AI để giảm thiểu tối đa hiện tượng <strong>Hallucination (Ảo giác AI)</strong> khi tạo mã nguồn hay phân tích học thuật.
+                Làm chủ kỹ thuật thiết kế <strong>Prompt Nâng cao</strong> (như Chain-of-Thought hay Few-shot). Hiểu rõ cách phân tích và kiểm soát chất lượng dữ liệu đầu ra từ AI để giảm thiểu tối đa hiện tượng <strong>Hallucination (Ảo giác AI)</strong> khi viết code hay phân tích học thuật.
               </p>
             </div>
             <div className="bg-gray-50 p-4 rounded-lg border border-gray-100">
               <h4 className="font-semibold text-blue-700 mb-2">Hợp tác trực tuyến</h4>
               <p className="text-sm text-gray-600">
-                Thực hành <strong>Quản lý tiến độ Agile</strong> trên Trello và quản lý mã nguồn qua <strong>GitHub</strong> thông qua dự án <strong>Adjuge</strong>. Học được cách tổ chức các nhánh phát triển độc lập và trực tiếp <strong>giải quyết xung đột mã nguồn (merge conflict)</strong> khi tích hợp code của nhóm.
+                Thực hành <strong>Quản lý tiến độ Agile</strong> trên Trello và quản lý mã nguồn qua <strong>GitHub</strong> thông qua dự án <strong>Adjuge</strong>. Mình học được cách phối hợp tổ chức các nhánh phát triển độc lập và trực tiếp <strong>giải quyết xung đột mã nguồn (merge conflict)</strong> khi tích hợp code chung với cả nhóm.
               </p>
             </div>
           </div>
@@ -323,11 +323,11 @@ const ReflectionContent = () => (
           <ul className="space-y-3 text-gray-600 text-justify">
             <li className="flex items-start gap-2">
               <Award className="text-green-500 flex-shrink-0 mt-1" size={18} />
-              <span><strong>Điểm đắc ý:</strong> Xây dựng được quy tắc cá nhân để bảo vệ sự <strong>Liêm chính học thuật</strong>, tuyệt đối không copy-paste mù quáng mà luôn kiểm tra tính đúng đắn và tối ưu lại thuật toán do AI đề xuất.</span>
+              <span><strong>Điểm đắc ý:</strong> Xây dựng được quy tắc cá nhân để bảo vệ sự <strong>Liêm chính học thuật</strong>, tuyệt đối không copy-paste mù quáng mà luôn tự mình kiểm tra tính đúng đắn và tối ưu lại thuật toán do AI đề xuất.</span>
             </li>
             <li className="flex items-start gap-2">
               <Target className="text-red-400 flex-shrink-0 mt-1" size={18} />
-              <span><strong>Thách thức:</strong> Khi mới làm quen với Prompt Engineering để tạo script tự động hóa, tôi viết câu lệnh cơ bản khiến AI trả về code rác và lỗi logic nghiêm trọng do <strong>Hallucination</strong>. Tôi đã giải quyết bằng cách áp dụng cấu trúc <strong>Prompt Nâng cao</strong> (đóng vai kỹ sư phần mềm, phân rã tác vụ lớn thành các bước tuần tự rõ ràng kèm dữ liệu mẫu) để kiểm soát chất lượng sinh code.</span>
+              <span><strong>Thách thức:</strong> Hồi mới mày mò học Prompt Engineering để tạo script tự động hóa, mình cứ viết câu lệnh cơ bản sơ sài khiến AI liên tục trả về code rác và lỗi logic do hiện tượng <strong>Hallucination</strong>. Mình đã tự vượt qua bằng cách chuyển sang cấu trúc <strong>Prompt Nâng cao</strong> (đóng vai kỹ sư phần mềm, phân rã tác vụ lớn thành các bước tuần tự rõ ràng kèm dữ liệu mẫu) để kiểm soát chất lượng sinh code.</span>
             </li>
           </ul>
         </section>
