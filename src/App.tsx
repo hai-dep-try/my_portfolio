@@ -17,10 +17,11 @@ const PROJECTS = [
   {
     id: 1,
     title: "Bài 1: Máy tính và các thiết bị ngoại vi",
-    goal: "Xây dựng tư duy quản lý dữ liệu khoa học, áp dụng quy tắc đặt tên chuẩn mực để tối ưu hóa việc lưu trữ, tìm kiếm mã nguồn và tài liệu cho các dự án phần mềm.",
+    goal: "Thành thạo các thao tác cơ bản trên hệ điều hành Windows để quản lý và tổ chức tệp tin khoa học.",
     process: [
-      "Thiết lập cấu trúc: Thay vì để tệp tin lộn xộn ở màn hình Desktop, mình đã xây dựng một cây thư mục phân cấp theo logic dự án phần mềm (Root > Src > Docs > Assets).",
-      "Chuẩn hóa định dạng: Áp dụng quy tắc đặt tên không dấu, không khoảng trắng, sử dụng chuẩn snake_case (ví dụ: bao_cao_adjuge.pdf) hoặc camelCase cho toàn bộ thư mục và tệp tin. Điều này giúp tránh tuyệt đối các lỗi gãy đường dẫn (broken path) khi tải code lên các server hoặc GitHub sau này."
+      "Thao tác thư mục: Học cách mở File Explorer, tạo mới và quản lý cấu trúc thư mục học tập cá nhân.",
+      "Quản lý tệp tin: Tạo tệp văn bản GhiChu.txt, đổi tên thành GhiChuQuanTrong.txt, thực hành sao chép (Copy) và di chuyển (Cut) tệp vào thư mục con TaiLieu.",
+      "Xử lý nâng cao: Thực hành xóa tệp vào Thùng rác (Delete), xóa vĩnh viễn không qua Thùng rác (Shift + Delete) và khôi phục lại tệp tin đã xóa (Restore)."
     ],
     pdfUrl: "Bai 1 Bao cao.pdf"
   },
@@ -60,11 +61,12 @@ const PROJECTS = [
   {
     id: 5,
     title: "Bài 5: Sáng tạo nội dung số",
-    goal: "Vận dụng đa công cụ sáng tạo để thiết kế các ấn phẩm truyền thông đa phương tiện, giúp trực quan hóa và \"tiếp thị\" các tính năng kỹ thuật khô khan của phần mềm đến người dùng cuối.",
+    goal: "Ứng dụng linh hoạt các mô hình AI tạo sinh khác nhau để đồng sáng tạo nội dung số chất lượng cao từ ý tưởng, văn bản cho đến hình ảnh minh họa.",
     process: [
-      "Lập kế hoạch nội dung: Sử dụng tính năng Database của Notion để xây dựng Content Calendar (Lịch trình đăng bài), viết kịch bản chi tiết trước khi thiết kế.",
-      "Thiết kế hình ảnh: Dùng Canva để chuyển đổi các luồng dữ liệu (Data flow) phức tạp thành một Infographic 4 bước thân thiện, và thiết kế một Poster sự kiện ra mắt có độ tương phản cao, tích hợp mã QR.",
-      "Sản xuất Video: Quay màn hình thao tác tính năng (Screencast) bằng OBS, sau đó đưa vào CapCut PC để tăng tốc độ, chèn phụ đề tự động (Auto-captions) và âm thanh tạo ra một video TikTok/Reels hướng dẫn dài 60 giây."
+      "Lên ý tưởng & Dàn ý: Sử dụng Claude đóng vai chuyên gia nội dung để brainstorm 3 góc nhìn độc đáo về chủ đề 'AI và Gen Z' và thiết lập dàn ý chi tiết.",
+      "Viết chi tiết & Biên tập: Sử dụng ChatGPT viết chi tiết phần mở bài và thân bài, sau đó tự biên tập lại khoảng 50% nội dung để đảm bảo tính tự nhiên và chính xác.",
+      "Tạo ảnh minh họa: Sử dụng mô hình Imagen tích hợp trong Google Gemini để sản xuất hình ảnh minh họa 3D (khổ 16:9) bám sát nội dung bài viết.",
+      "Thiết kế bố cục layout: Sử dụng ChatGPT tư vấn cách dàn trang (font chữ, vị trí chèn ảnh, khối trích dẫn) trước khi hoàn thiện sản phẩm trên Microsoft Word."
     ],
     pdfUrl: "Báo cáo tuần 5.pdf",
     productUrl: "AI và Gen Z.pdf"
