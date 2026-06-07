@@ -23,7 +23,7 @@ const PROJECTS = [
       "Sử dụng phím tắt và các tính năng quản lý tệp tin nâng cao.",
       "Sao lưu dữ liệu lên nền tảng đám mây (Google Drive)."
     ],
-    pdfUrl: ""
+    pdfUrl: "Bai 1 Bao cao.pdf"
   },
   {
     id: 2,
@@ -67,7 +67,8 @@ const PROJECTS = [
       "Tạo hình ảnh minh họa bằng công cụ AI (Midjourney/DALL-E).",
       "Biên tập và hoàn thiện nội dung cuối cùng."
     ],
-    pdfUrl: "Báo Cáo Sáng Tạo Nội Dung Đa Phương Tiện.pdf"
+    pdfUrl: "Báo cáo tuần 5.pdf",
+    productUrl: "AI và Gen Z.pdf"
   },
   {
     id: 6,
@@ -137,11 +138,12 @@ const HomeContent = () => (
   </div>
 );
 
-const ProjectCard = ({ project }: { project: typeof PROJECTS[0] }) => {
+const ProjectCard = ({ project }: { project: typeof PROJECTS[0] & { productUrl?: string } }) => {
   const [isOpen, setIsOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState<'report' | 'product'>('report');
 
-  // Encode URL properly for paths with spaces and Vietnamese characters
-  const encodedPdfPath = project.pdfUrl ? encodeURI(`/${project.pdfUrl}`) : "";
+  const currentPdf = activeTab === 'report' ? project.pdfUrl : project.productUrl;
+  const encodedPdfPath = currentPdf ? encodeURI(`/${currentPdf}`) : "";
 
   return (
     <div className="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden transition-all duration-200">
@@ -183,11 +185,37 @@ const ProjectCard = ({ project }: { project: typeof PROJECTS[0] }) => {
 
             {project.pdfUrl ? (
               <div className="border border-gray-200 rounded-xl overflow-hidden bg-gray-50 shadow-sm">
+                {/* Tabs selection if product exists */}
+                {project.productUrl && (
+                  <div className="flex border-b border-gray-200 bg-gray-100">
+                    <button
+                      onClick={() => setActiveTab('report')}
+                      className={`flex-1 py-2.5 text-xs font-semibold border-r border-gray-200 transition-all ${
+                        activeTab === 'report'
+                          ? 'bg-white text-blue-600 border-b-2 border-b-blue-600'
+                          : 'text-gray-500 hover:text-gray-700 hover:bg-gray-50'
+                      }`}
+                    >
+                      Báo cáo lý thuyết
+                    </button>
+                    <button
+                      onClick={() => setActiveTab('product')}
+                      className={`flex-1 py-2.5 text-xs font-semibold transition-all ${
+                        activeTab === 'product'
+                          ? 'bg-white text-blue-600 border-b-2 border-b-blue-600'
+                          : 'text-gray-500 hover:text-gray-700 hover:bg-gray-50'
+                      }`}
+                    >
+                      Sản phẩm thực tế (AI & Gen Z)
+                    </button>
+                  </div>
+                )}
+
                 {/* PDF Toolbar */}
                 <div className="bg-gray-100 border-b border-gray-200 px-4 py-2.5 flex items-center justify-between flex-wrap gap-2">
                   <div className="flex items-center gap-2 min-w-0">
                     <FileText className="text-red-500 flex-shrink-0" size={18} />
-                    <span className="text-sm font-medium text-gray-700 truncate">{project.pdfUrl}</span>
+                    <span className="text-sm font-medium text-gray-700 truncate">{currentPdf}</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <a
@@ -200,7 +228,7 @@ const ProjectCard = ({ project }: { project: typeof PROJECTS[0] }) => {
                     </a>
                     <a
                       href={encodedPdfPath}
-                      download={project.pdfUrl}
+                      download={currentPdf}
                       className="text-xs bg-blue-600 text-white px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-blue-700 transition-colors shadow-xs font-medium"
                     >
                       Tải xuống
